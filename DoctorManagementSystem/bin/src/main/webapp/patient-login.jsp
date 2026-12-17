@@ -1,0 +1,2 @@
+<%@ page contentType="text/html;charset=UTF-8" %><!DOCTYPE html><html><head><title>Patient Login</title><link rel="stylesheet" href="style.css"></head><body><div class="card narrow"><h2>Patient Login</h2><p class="error">${error}</p><p class="success">${message}</p>
+<form action="patient-login" method="post"><label>Email</label><input type="email" name="email" required><label>Password</label><input type="password" name="password" required><button>Login</button></form><p><a href="patient-register.jsp">Create account</a> | <a href="index.jsp">Home</a></p></div></body></html>
